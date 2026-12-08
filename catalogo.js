@@ -342,7 +342,6 @@
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-05.jpg", name: "Cumaru" },
             // Forro ripado de Cumaru: a madeira ocupa o topo do quadro —
             // o corte padrão (65%) mostraria só o estar. Sobe o enquadramento.
-            { src: "forros/ripado-de-cumaru-01.webp", name: "Cumaru", focus: '30%' },
             { src: "forros/ripado-de-cumaru-02.webp", name: "Cumaru", focus: '40%' },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-08.jpg", name: "Cumaru" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-09.jpg", name: "Milano" },
