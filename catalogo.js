@@ -358,14 +358,12 @@
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-21.jpg", name: "Carvalho Europeu Batman", pairNext: true },
             { src: "forros/novas/FO-N-01.jpg", name: "Cabreúva Dourada" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-22.jpg", name: "Toblerone de Cabreúva Branca" },
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-23.jpg", name: "Freijó" },
+            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-23.jpg", name: "Peroba Dourada" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-25.jpg", name: "Cumaru" },
             // Novas fotos (sem descrição por enquanto)
             // Retratos de sala em que o forro ripado ocupa o terço superior —
             // o corte padrão (65%) mostra só o piso. Sobe o enquadramento.
-            { src: "forros/novas/FO-N-03.jpg", focus: '15%' },
-            { src: "forros/novas/FO-N-04.jpg", focus: '15%' },
-            { src: "forros/novas/FO-N-05.jpg" },
+            { src: "forros/novas/FO-N-03.jpg", name: "Cabreúva Dourada", focus: '15%' },
             { src: "forros/novas/FO-N-06.jpg" },
             { src: "forros/novas/FO-N-07.jpg" }
           ]
