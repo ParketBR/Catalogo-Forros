@@ -335,7 +335,6 @@
             { type: 'youtube', id: 'LJ1Ga815DLg', vertical: true }
           ],
           images: [
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-01.jpg", name: "Carvalho Europeu" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-02.jpg", name: "Freijó" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-03.jpg", name: "Cumaru" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-04.jpg", name: "Cumaru" },
@@ -364,7 +363,8 @@
             // o corte padrão (65%) mostra só o piso. Sobe o enquadramento.
             { src: "forros/novas/FO-N-03.jpg", name: "Cabreúva Dourada", focus: '15%' },
             { src: "forros/novas/FO-N-06.jpg" },
-            { src: "forros/novas/FO-N-07.jpg" }
+            { src: "forros/novas/FO-N-07.jpg" },
+            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-01.jpg", name: "Carvalho Europeu Capuccino" }
           ]
         }
       ];
