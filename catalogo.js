@@ -344,7 +344,8 @@
             { src: "forros/ripado-de-cumaru-02.webp", name: "Cumaru", focus: '40%' },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-08.jpg", name: "Cumaru" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-09.jpg", name: "Milano" },
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-10.jpg", name: "Carvalho Europeu Smoked" },
+            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-10.jpg", name: "Carvalho Europeu Smoked", pairNext: true },
+            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-21.jpg", name: "Carvalho Europeu Batman" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-12.jpg", name: "Freijó" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-13.jpg", name: "Cabreúva Dourada" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-14.jpg", name: "Cabreúva Dourada" },
@@ -352,16 +353,14 @@
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-17.jpg", name: "Tauari" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-19.jpg", name: "Pau Mulato" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-20.jpg", name: "Cumaru" },
-            // Par lado a lado (`pairNext`): esta foto divide a tela com a seguinte
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-21.jpg", name: "Carvalho Europeu Batman", pairNext: true },
-            { src: "forros/novas/FO-N-01.jpg", name: "Cabreúva Dourada" },
+            { src: "forros/novas/FO-N-01.jpg", name: "Cabreúva Dourada", pairNext: true },
+            { src: "forros/novas/FO-N-03.jpg", name: "Cabreúva Dourada", focus: '15%' },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-22.jpg", name: "Toblerone de Cabreúva Branca" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-23.jpg", name: "Peroba Dourada" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-25.jpg", name: "Cumaru" },
             // Novas fotos (sem descrição por enquanto)
             // Retratos de sala em que o forro ripado ocupa o terço superior —
             // o corte padrão (65%) mostra só o piso. Sobe o enquadramento.
-            { src: "forros/novas/FO-N-03.jpg", name: "Cabreúva Dourada", focus: '15%' },
             { src: "forros/novas/FO-N-06.jpg" },
             { src: "forros/novas/FO-N-07.jpg" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-01.jpg", name: "Carvalho Europeu Capuccino" }
