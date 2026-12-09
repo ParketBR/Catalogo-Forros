@@ -356,7 +356,7 @@
             // Novas fotos (sem descrição por enquanto)
             // Retratos de sala em que o forro ripado ocupa o terço superior —
             // o corte padrão (65%) mostra só o piso. Sobe o enquadramento.
-            { src: "forros/novas/FO-N-06.jpg", name: "Cumaru", focus: '62%' },
+            { src: "forros/novas/FO-N-06.jpg", name: "Cumaru", focus: '76%' },
             { src: "forros/novas/FO-N-07.jpg", name: "Tauari" },
             { src: "autoload/Hero.webp", name: "Cumaru" },
             { src: "forros/novas2/sala-lareira-vista-mata.webp" },
