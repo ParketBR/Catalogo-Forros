@@ -364,7 +364,7 @@
             { src: "forros/novas2/sala-cortinas-carvalho.webp" },
             { src: "forros/novas2/mesa-jantar-forro-madeira.webp" },
             { src: "forros/novas2/sala-estar-forro-ripado.webp", focus: '30%' },
-            { src: "forros/novas2/galeria-forro-demolicao.webp" },
+            { src: "forros/novas2/galeria-forro-demolicao.webp", name: "Peroba de Demolição" },
             { src: "forros/novas2/varanda-espreguicadeiras.webp" },
             { src: "forros/novas2/fachada-beiral-azul.webp" },
             { src: "forros/novas2/beiral-mulher-sentada.webp" },
