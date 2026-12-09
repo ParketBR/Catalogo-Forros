@@ -357,7 +357,17 @@
             // o corte padrão (65%) mostra só o piso. Sobe o enquadramento.
             { src: "forros/novas/FO-N-06.jpg", name: "Cumaru", focus: '62%' },
             { src: "forros/novas/FO-N-07.jpg", name: "Tauari" },
-            { src: "autoload/Hero.webp", name: "Cumaru" }
+            { src: "autoload/Hero.webp", name: "Cumaru" },
+            { src: "forros/novas2/sala-lareira-vista-mata.webp" },
+            { src: "forros/novas2/escada-escultural.webp", pairNext: true },
+            { src: "forros/novas2/corredor-adega.webp" },
+            { src: "forros/novas2/sala-cortinas-carvalho.webp" },
+            { src: "forros/novas2/mesa-jantar-forro-madeira.webp" },
+            { src: "forros/novas2/sala-estar-forro-ripado.webp", focus: '30%' },
+            { src: "forros/novas2/galeria-forro-demolicao.webp" },
+            { src: "forros/novas2/varanda-espreguicadeiras.webp" },
+            { src: "forros/novas2/fachada-beiral-azul.webp" },
+            { src: "forros/novas2/beiral-mulher-sentada.webp" }
           ]
         }
       ];
