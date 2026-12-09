@@ -321,6 +321,7 @@
             { type: 'mp4', src: 'https://parket.com.br/wp-content/uploads/2026/05/Parket-LaminaCarvalho.mp4', vertical: true, poster: 'forros/video-1-cover.jpg' },
             { type: 'mp4', src: 'https://parket.com.br/wp-content/uploads/2026/05/ApKikoVertical-1.mp4', vertical: true },
             { type: 'mp4', src: 'https://parket.com.br/wp-content/uploads/2026/05/ForroObraFelipe.mp4', vertical: true },
+            { type: 'mp4', src: 'forros/videos/forro-obra.mp4', vertical: true, poster: 'forros/videos/forro-obra-cover.jpg' },
             { type: 'youtube', id: 'aC4sHBcA5vI', vertical: true },
             { type: 'youtube', id: 'VuOfu0tEk8c', vertical: true },
             { type: 'youtube', id: 'UucHvujgYM0', vertical: true },
