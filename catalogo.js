@@ -988,7 +988,6 @@
           const productVideos = buildVideos(product.videos);
           if (productVideos) productSection.appendChild(productVideos);
         } else if (product.images && product.images.length) {
-          if (SINGLE_CATEGORY) { const mi = buildModelsIndex(product); if (mi) productSection.appendChild(mi); }
           productSection.appendChild(buildSimpleProduct(product));
         } else {
           productSection.appendChild(buildProductCover(product));
