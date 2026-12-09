@@ -367,7 +367,9 @@
             { src: "forros/novas2/galeria-forro-demolicao.webp" },
             { src: "forros/novas2/varanda-espreguicadeiras.webp" },
             { src: "forros/novas2/fachada-beiral-azul.webp" },
-            { src: "forros/novas2/beiral-mulher-sentada.webp" }
+            { src: "forros/novas2/beiral-mulher-sentada.webp" },
+            { src: "forros/novas2/sala-parede-pedra-lareira.webp", focus: '25%' },
+            { src: "forros/novas2/corredor-portas-pivotantes.webp" }
           ]
         }
       ];
