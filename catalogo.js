@@ -370,7 +370,8 @@
             { src: "forros/novas2/fachada-beiral-azul.webp" },
             { src: "forros/novas2/beiral-mulher-sentada.webp" },
             { src: "forros/novas2/sala-parede-pedra-lareira.webp", focus: '25%' },
-            { src: "forros/novas2/corredor-portas-pivotantes.webp" }
+            { src: "forros/novas2/corredor-portas-pivotantes.webp" },
+            { src: "forros/novas2/sala-estar-jantar-iluminada.webp", name: "Freijó", focus: '35%' }
           ]
         }
       ];
