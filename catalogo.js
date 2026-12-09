@@ -338,12 +338,7 @@
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-02.jpg", name: "Freijó" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-03.jpg", name: "Cumaru" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-04.jpg", name: "Cumaru" },
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-05.jpg", name: "Cumaru" },
-            // Forro ripado de Cumaru: a madeira ocupa o topo do quadro —
-            // o corte padrão (65%) mostraria só o estar. Sobe o enquadramento.
-            { src: "forros/ripado-de-cumaru-02.webp", name: "Cumaru", focus: '40%' },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-08.jpg", name: "Cumaru" },
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-09.jpg", name: "Milano" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-10.jpg", name: "Carvalho Europeu Smoked", pairNext: true },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-21.jpg", name: "Carvalho Europeu Batman" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-12.jpg", name: "Freijó" },
