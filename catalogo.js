@@ -356,8 +356,7 @@
             // Retratos de sala em que o forro ripado ocupa o terço superior —
             // o corte padrão (65%) mostra só o piso. Sobe o enquadramento.
             { src: "forros/novas/FO-N-06.jpg", name: "Cumaru", focus: '62%' },
-            { src: "forros/novas/FO-N-07.jpg", name: "Tauari" },
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-01.jpg", name: "Carvalho Europeu Capuccino" }
+            { src: "forros/novas/FO-N-07.jpg", name: "Tauari" }
           ]
         }
       ];
