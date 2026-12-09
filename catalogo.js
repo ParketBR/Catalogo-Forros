@@ -364,12 +364,13 @@
             { src: "forros/novas2/corredor-adega.webp" },
             { src: "forros/novas2/sala-cortinas-carvalho.webp" },
             { src: "forros/novas2/mesa-jantar-forro-madeira.webp" },
-            { src: "forros/novas2/sala-estar-forro-ripado.webp", focus: '30%' },
+            // Par lado a lado (`pairNext`): as duas fotos em pé dividem a tela
+            { src: "forros/novas2/sala-estar-forro-ripado.webp", pairNext: true },
+            { src: "forros/novas2/sala-parede-pedra-lareira.webp" },
             { src: "forros/novas2/galeria-forro-demolicao.webp", name: "Peroba de Demolição" },
             { src: "forros/novas2/varanda-espreguicadeiras.webp" },
             { src: "forros/novas2/fachada-beiral-azul.webp" },
             { src: "forros/novas2/beiral-mulher-sentada.webp" },
-            { src: "forros/novas2/sala-parede-pedra-lareira.webp", focus: '25%' },
             { src: "forros/novas2/corredor-portas-pivotantes.webp" },
             { src: "forros/novas2/sala-estar-jantar-iluminada.webp", name: "Freijó", focus: '35%' }
           ]
