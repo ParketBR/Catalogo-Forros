@@ -341,7 +341,6 @@
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-08.jpg", name: "Cumaru" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-10.jpg", name: "Carvalho Europeu Smoked", pairNext: true },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-21.jpg", name: "Carvalho Europeu Batman" },
-            { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-12.jpg", name: "Freijó" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-13.jpg", name: "Cabreúva Dourada" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-14.jpg", name: "Cabreúva Dourada" },
             { src: "https://parket.com.br/wp-content/uploads/2025/10/PRO_FO-15.jpg", name: "Tauari" },
